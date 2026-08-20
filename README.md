@@ -107,18 +107,3 @@ I'm a first-year Computer Science (AI/ML) student at Symbiosis Skills and Profes
 
 ---
 
-## `stats`
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rishgotrizz&show_icons=true&bg_color=0d1117&title_color=00FF66&text_color=c9d1d9&icon_color=00FF66&border_color=30363d" alt="GitHub Stats" width="48%" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishgotrizz&layout=compact&bg_color=0d1117&title_color=00FF66&text_color=c9d1d9&icon_color=00FF66&border_color=30363d" alt="Top Languages" width="48%" />
-</p>
-
----
-
-<br />
-
-<p align="center">
-  <code>&gt; learning. building. iterating._</code>
-</p>
